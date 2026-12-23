@@ -17,7 +17,7 @@ for v in (
     "KICAD8_SYMBOL_DIR",
     "KICAD9_SYMBOL_DIR",
 ):
-    os.environ[v] = _SYM_DIR
+    os.environ.setdefault(v, _SYM_DIR)
 
 import skidl  # noqa: E402
 
